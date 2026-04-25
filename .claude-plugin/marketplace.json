@@ -1,0 +1,767 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-knowledge",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "knowledge",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "deviantony-canon",
+      "source": {
+        "source": "github",
+        "repo": "deviantony/canon"
+      },
+      "description": "Claude Annotation tool for code and content markup.",
+      "category": "knowledge",
+      "tags": [
+        "annotation-tool",
+        "documentation",
+        "annotation",
+        "markup",
+        "code"
+      ]
+    },
+    {
+      "name": "nativewind-nativewind",
+      "source": {
+        "source": "github",
+        "repo": "nativewind/nativewind"
+      },
+      "description": "Educational resource explaining Nativewind v5 architecture, CSS pipeline, and codebase structure for contributors and developers.",
+      "category": "knowledge",
+      "tags": [
+        "documentation",
+        "architecture",
+        "codebase-guide",
+        "nativewind",
+        "css",
+        "mobile",
+        "react-native"
+      ]
+    },
+    {
+      "name": "lijigang-ljg-skill-xray-book",
+      "source": {
+        "source": "github",
+        "repo": "lijigang/ljg-skill-xray-book"
+      },
+      "description": "Claude Code skill for deep book analysis using three-layer compression to extract and visualize learning structures from texts.",
+      "category": "knowledge",
+      "tags": [
+        "content-analysis",
+        "knowledge-extraction",
+        "book-analysis",
+        "learning",
+        "structure",
+        "compression",
+        "reading"
+      ]
+    },
+    {
+      "name": "joeseesun-anything-to-notebooklm",
+      "source": {
+        "source": "github",
+        "repo": "joeseesun/anything-to-notebooklm"
+      },
+      "description": "Convert any content or file format into NotebookLM-compatible formats. Enables seamless integration of diverse data sources with Google's AI learning tool.",
+      "category": "knowledge",
+      "tags": [
+        "content-transformation",
+        "ai-integration",
+        "data-import",
+        "notebooklm",
+        "content-conversion",
+        "file-import",
+        "google-ai"
+      ]
+    },
+    {
+      "name": "ai4curation-curation-skills",
+      "source": {
+        "source": "github",
+        "repo": "ai4curation/curation-skills"
+      },
+      "description": "Claude skills for knowledge curation, content organization, and information management tasks. Supports library building and knowledge-based workflows.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-management",
+        "content-curation",
+        "curation",
+        "content-organization",
+        "information-discovery"
+      ]
+    },
+    {
+      "name": "hhopkins2-smart-docs",
+      "source": {
+        "source": "github",
+        "repo": "HHopkins2/smart-docs"
+      },
+      "description": "Documentation management app with Claude plugin for intelligent doc organization, search, and maintenance.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-base",
+        "doc-management",
+        "ai-search",
+        "documentation",
+        "docs",
+        "knowledge-management",
+        "search",
+        "organization"
+      ]
+    },
+    {
+      "name": "gustin-craft-cli",
+      "source": {
+        "source": "github",
+        "repo": "gustin/craft-cl"
+      },
+      "description": "Command-line interface for Craft.do workspace API enabling terminal-based document management. Read, write, and organize documents programmatically.",
+      "category": "knowledge",
+      "tags": [
+        "cli-tool",
+        "api-integration",
+        "document-management",
+        "craft",
+        "cli",
+        "api",
+        "documentation",
+        "workspace"
+      ]
+    },
+    {
+      "name": "aserper-rtfd",
+      "source": {
+        "source": "github",
+        "repo": "aserper/RTFD"
+      },
+      "description": "Local documentation server for Claude Code that runs on your machine without cloud services or API keys, keeping documentation current and accessible.",
+      "category": "knowledge",
+      "tags": [
+        "documentation",
+        "knowledge-base",
+        "local-tools",
+        "local-server",
+        "offline",
+        "no-api"
+      ]
+    },
+    {
+      "name": "ryanchen01-documentation-skills",
+      "source": {
+        "source": "github",
+        "repo": "ryanchen01/documentation-skills"
+      },
+      "description": "Practical agent skills for documentation analysis and reporting with emphasis on generating actionable insights.",
+      "category": "knowledge",
+      "tags": [
+        "documentation-tools",
+        "analysis-automation",
+        "reporting",
+        "documentation",
+        "analysis",
+        "agents",
+        "skills"
+      ]
+    },
+    {
+      "name": "joeseesun-knowledge-site-creator",
+      "source": {
+        "source": "github",
+        "repo": "joeseesun/knowledge-site-creator"
+      },
+      "description": "Skill for automating the creation and deployment of knowledge base and documentation websites.",
+      "category": "knowledge",
+      "tags": [
+        "documentation-automation",
+        "content-creation",
+        "site-generation",
+        "documentation",
+        "knowledge-base",
+        "automation",
+        "content",
+        "website"
+      ]
+    },
+    {
+      "name": "mintlify-docs",
+      "source": {
+        "source": "github",
+        "repo": "mintlify/docs"
+      },
+      "description": "Official Mintlify documentation and guides for building and deploying documentation sites with Mintlify's platform.",
+      "category": "knowledge",
+      "tags": [
+        "docs-reference",
+        "onboarding",
+        "documentation",
+        "mintlify",
+        "guides",
+        "reference",
+        "setup"
+      ]
+    },
+    {
+      "name": "dnvriend-markdown-quiz-exporter-tool",
+      "source": {
+        "source": "github",
+        "repo": "dnvriend/markdown-quiz-exporter-tool"
+      },
+      "description": "CLI tool that converts markdown-formatted quizzes into multiple formats including Anki decks, Flashcard Hero, and interactive HTML. Great for educators and learners.",
+      "category": "knowledge",
+      "tags": [
+        "education-tools",
+        "content-export",
+        "learning",
+        "quiz",
+        "markdown",
+        "flashcards",
+        "anki",
+        "export"
+      ]
+    },
+    {
+      "name": "hermeticormus-floraheritage",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/FloraHeritage"
+      },
+      "description": "Educational platform for botanical heritage preservation, documentation, and species knowledge management.",
+      "category": "knowledge",
+      "tags": [
+        "domain-specific",
+        "education",
+        "botanical",
+        "heritage",
+        "preservation",
+        "plants"
+      ]
+    },
+    {
+      "name": "hermeticormus-hermetic-academy",
+      "source": {
+        "source": "github",
+        "repo": "HermeticOrmus/hermetic-academy"
+      },
+      "description": "Interactive web application teaching Hermetic principles through beautiful educational experiences with ethical design.",
+      "category": "knowledge",
+      "tags": [
+        "education",
+        "philosophy",
+        "interactive-content",
+        "hermetic",
+        "interactive",
+        "learning"
+      ]
+    },
+    {
+      "name": "netsirius-tutor-plugin",
+      "source": {
+        "source": "github",
+        "repo": "netsirius/tutor-plugin"
+      },
+      "description": "Plugin marketplace enabling programming tutors to leverage Claude Code for educational assistance.",
+      "category": "knowledge",
+      "tags": [
+        "education",
+        "tutoring",
+        "marketplace",
+        "programming",
+        "learning"
+      ]
+    },
+    {
+      "name": "zwmmm-k12-skills",
+      "source": {
+        "source": "github",
+        "repo": "zwmmm/k12-skills"
+      },
+      "description": "Example skills and plugins for K-12 educational contexts. Reference implementation for education-focused Claude Code extensions.",
+      "category": "knowledge",
+      "tags": [
+        "education",
+        "example-code",
+        "skill-templates",
+        "k12",
+        "skills",
+        "examples",
+        "learning"
+      ]
+    },
+    {
+      "name": "roundtable02-tutor-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "roundtable02/tutor-skills"
+      },
+      "description": "Claude skill for configuring and initializing tutoring sessions and curriculum. Sets up structured learning pathways and educational frameworks.",
+      "category": "knowledge",
+      "tags": [
+        "education",
+        "setup",
+        "curriculum-design",
+        "tutor",
+        "curriculum",
+        "configuration",
+        "learning"
+      ]
+    },
+    {
+      "name": "terrylica-claude-code-skills-github-issues",
+      "source": {
+        "source": "github",
+        "repo": "terrylica/claude-code-skills-github-issues"
+      },
+      "description": "Engineering knowledge base designed for team collaboration, issue tracking, and documentation management via GitHub.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-management",
+        "collaboration",
+        "knowledge-base",
+        "team-collaboration",
+        "documentation",
+        "github-issues"
+      ]
+    },
+    {
+      "name": "mikotoio-mikoto-1",
+      "source": {
+        "source": "github",
+        "repo": "mikotoIO/mikoto"
+      },
+      "description": "Skill for creating and updating project-specific knowledge, patterns, and workflows to help Claude remember custom guidance.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-management",
+        "context-building",
+        "skill-training",
+        "knowledge",
+        "memory",
+        "patterns",
+        "workflows",
+        "training"
+      ]
+    },
+    {
+      "name": "telvokdev-librarian",
+      "source": {
+        "source": "github",
+        "repo": "telvokdev/librarian"
+      },
+      "description": "Plugin for capturing, organizing, and retrieving knowledge bases for Claude Code and MCP client integration.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-management",
+        "documentation",
+        "capture",
+        "retrieval",
+        "claude-integration"
+      ]
+    },
+    {
+      "name": "nicholasspisak-second-brain-2",
+      "source": {
+        "source": "github",
+        "repo": "nicholasspisak/second-brain"
+      },
+      "description": "Quality assurance and linting tool for second brain knowledge systems ensuring consistency and structure. Knowledge base maintenance utility.",
+      "category": "knowledge",
+      "tags": [
+        "quality-control",
+        "organization",
+        "knowledge-system",
+        "knowledge-management",
+        "linting",
+        "quality-assurance"
+      ]
+    },
+    {
+      "name": "huifer-claude-code-knowcraft",
+      "source": {
+        "source": "github",
+        "repo": "huifer/Claude-Code-KnowCraf"
+      },
+      "description": "Intelligent knowledge management assistant that auto-analyzes, organizes, and optimizes knowledge bases. Supports smart document classification and retrieval.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-system",
+        "document-organization",
+        "ai-learning",
+        "knowledge-management",
+        "organization",
+        "analysis",
+        "optimization",
+        "learning"
+      ]
+    },
+    {
+      "name": "tumblecat44-only-english",
+      "source": {
+        "source": "github",
+        "repo": "tumblecat44/only-english"
+      },
+      "description": "Educational tools integrated with Claude Code for improving English language skills during development.",
+      "category": "knowledge",
+      "tags": [
+        "education",
+        "language-learning",
+        "english",
+        "learning",
+        "language",
+        "tools"
+      ]
+    },
+    {
+      "name": "larksuite-cli-6",
+      "source": {
+        "source": "github",
+        "repo": "larksuite/cl"
+      },
+      "description": "Claude skill for creating and managing knowledge bases in Lark Wiki, enabling collaborative documentation, knowledge organization, and content publishing.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-management",
+        "documentation",
+        "collaboration",
+        "lark",
+        "wiki",
+        "knowledge",
+        "base"
+      ]
+    },
+    {
+      "name": "pluginagentmarketplace-custom-plugin-computer-science",
+      "source": {
+        "source": "github",
+        "repo": "pluginagentmarketplace/custom-plugin-computer-science"
+      },
+      "description": "Computer Science fundamentals learning roadmap plugin for Claude providing structured educational guidance.",
+      "category": "knowledge",
+      "tags": [
+        "education",
+        "learning-path",
+        "fundamentals",
+        "computer-science",
+        "learning",
+        "roadmap"
+      ]
+    },
+    {
+      "name": "imca0-just-laws",
+      "source": {
+        "source": "github",
+        "repo": "ImCa0/just-laws"
+      },
+      "description": "Claude skill for automatically formatting and indexing Chinese legal documents into VuePress. Supports batch processing and progress tracking for legal database management.",
+      "category": "knowledge",
+      "tags": [
+        "legal-research",
+        "automation",
+        "documentation",
+        "law",
+        "legal",
+        "china",
+        "chinese",
+        "vuepress"
+      ]
+    },
+    {
+      "name": "smallsmallq-pkulaw-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "SmallsmallQ/pkulaw-marketplace-"
+      },
+      "description": "Plugin marketplace specialized for PKULaw legal research and documentation tools.",
+      "category": "knowledge",
+      "tags": [
+        "legal-research",
+        "plugin-collection",
+        "specialized-marketplace",
+        "pkulaw",
+        "legal",
+        "marketplace",
+        "plugins",
+        "research"
+      ]
+    },
+    {
+      "name": "astro-han-karpathy-llm-wiki",
+      "source": {
+        "source": "github",
+        "repo": "astro-han/karpathy-llm-wik"
+      },
+      "description": "Knowledge resource and reference guide on large language models with insights from AI researcher Andrej Karpathy.",
+      "category": "knowledge",
+      "tags": [
+        "ai-ml-education",
+        "knowledge-resource",
+        "research-tools",
+        "llm",
+        "machine-learning",
+        "ai-research",
+        "education",
+        "knowledge-base"
+      ]
+    },
+    {
+      "name": "alchaincyf-karpathy-skill",
+      "source": {
+        "source": "github",
+        "repo": "alchaincyf/karpathy-skill"
+      },
+      "description": "Andrej Karpathy's AI/ML knowledge and perspectives packaged as agent skill. Provides machine learning expertise and thought leadership for AI-assisted development.",
+      "category": "knowledge",
+      "tags": [
+        "ml-expertise",
+        "knowledge-base",
+        "ai-learning",
+        "ai",
+        "ml",
+        "karpathy",
+        "knowledge",
+        "expertise"
+      ]
+    },
+    {
+      "name": "yyh211-claude-meta-skill",
+      "source": {
+        "source": "github",
+        "repo": "yyh211/claude-meta-skill"
+      },
+      "description": "Skill for aggregating and summarizing daily AI news and updates, keeping users informed on latest AI developments and trends.",
+      "category": "knowledge",
+      "tags": [
+        "content-aggregation",
+        "news-summary",
+        "automation",
+        "ai news",
+        "daily updates",
+        "trends",
+        "summaries"
+      ]
+    },
+    {
+      "name": "mrariden-claude-lab-notebook",
+      "source": {
+        "source": "github",
+        "repo": "mrariden/claude-lab-notebook"
+      },
+      "description": "Note-taking protocol plugin for Claude Code, enabling structured documentation and research tracking during development.",
+      "category": "knowledge",
+      "tags": [
+        "documentation",
+        "note-taking",
+        "research-tracking",
+        "notes",
+        "protocol",
+        "research",
+        "tracking"
+      ]
+    },
+    {
+      "name": "makenotion-claude-code-notion-plugin",
+      "source": {
+        "source": "github",
+        "repo": "makenotion/claude-code-notion-plugin"
+      },
+      "description": "Plugin connecting Claude Code directly to Notion, enabling seamless content creation and document management from Claude.",
+      "category": "knowledge",
+      "tags": [
+        "notion-integration",
+        "productivity",
+        "content-creation",
+        "notion",
+        "claude-integration",
+        "content-management",
+        "plugin"
+      ]
+    },
+    {
+      "name": "axtonliu-axton-obsidian-visual-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "axtonliu/axton-obsidian-visual-skills"
+      },
+      "description": "Obsidian plugin skill for generating and editing visual diagrams using Excalidraw. Integrates diagramming capabilities directly into note-taking workflows.",
+      "category": "knowledge",
+      "tags": [
+        "note-taking",
+        "diagram-generation",
+        "visualization",
+        "obsidian",
+        "excalidraw",
+        "diagrams",
+        "visual-notes",
+        "sketches"
+      ]
+    },
+    {
+      "name": "chkim-su-obsidian-writer",
+      "source": {
+        "source": "github",
+        "repo": "chkim-su/obsidian-writer"
+      },
+      "description": "Plugin integrating Obsidian note-taking with Claude Code for content creation and documentation workflows.",
+      "category": "knowledge",
+      "tags": [
+        "obsidian-integration",
+        "writing",
+        "documentation",
+        "obsidian",
+        "notes",
+        "integration"
+      ]
+    },
+    {
+      "name": "liquid-labs-question-and-answer",
+      "source": {
+        "source": "github",
+        "repo": "liquid-labs/question-and-answer"
+      },
+      "description": "Claude plugin for building interactive Q&A systems and knowledge bases. Supports querying, answering, and managing question sets.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-base",
+        "qa-system",
+        "information-retrieval",
+        "qa",
+        "knowledge",
+        "questions",
+        "answers",
+        "interactive"
+      ]
+    },
+    {
+      "name": "supermemoryai-claude-supermemory",
+      "source": {
+        "source": "github",
+        "repo": "supermemoryai/claude-supermemory"
+      },
+      "description": "AI-powered search and memory recall skill for efficiently finding and organizing information across documents.",
+      "category": "knowledge",
+      "tags": [
+        "search-engine",
+        "knowledge-management",
+        "information-retrieval",
+        "search",
+        "memory",
+        "knowledge-base",
+        "productivity"
+      ]
+    },
+    {
+      "name": "sanity-io-agent-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "sanity-io/agent-toolk"
+      },
+      "description": "Agent skill for implementing SEO and AEO (AI Engine Optimization) best practices in Sanity CMS. Guides optimization for search and AI discovery.",
+      "category": "knowledge",
+      "tags": [
+        "seo-optimization",
+        "content-cms",
+        "agent-skill",
+        "seo",
+        "sanity-cms",
+        "content-optimization",
+        "best-practices"
+      ]
+    },
+    {
+      "name": "zhiluop-siyuan-skills",
+      "source": {
+        "source": "github",
+        "repo": "zhiluop/siyuan-skills"
+      },
+      "description": "Plugin collection for SiYuan knowledge management and note-taking system integration.",
+      "category": "knowledge",
+      "tags": [
+        "note-taking",
+        "knowledge-management",
+        "integration",
+        "siyuan",
+        "notes",
+        "plugins"
+      ]
+    },
+    {
+      "name": "nicepkg-vsync",
+      "source": {
+        "source": "github",
+        "repo": "nicepkg/vsync"
+      },
+      "description": "Search and discover Claude Code skills, MCP servers, and AI tools from multiple marketplaces and repositories.",
+      "category": "knowledge",
+      "tags": [
+        "skill-discovery",
+        "mcp-registry",
+        "tool-search",
+        "discover",
+        "skills",
+        "mcp",
+        "search",
+        "marketplace",
+        "tools"
+      ]
+    },
+    {
+      "name": "hmislk-hmis-1",
+      "source": {
+        "source": "github",
+        "repo": "hmislk/hmis"
+      },
+      "description": "Documentation automation tool for HMIS systems, enabling generation and management of wiki-based knowledge bases.",
+      "category": "knowledge",
+      "tags": [
+        "documentation-generation",
+        "wiki-automation",
+        "content-cms",
+        "hmis",
+        "wiki",
+        "documentation",
+        "health-information",
+        "content-generation"
+      ]
+    },
+    {
+      "name": "liyuyun-lyy-deepwiki",
+      "source": {
+        "source": "github",
+        "repo": "liyuyun-lyy/deepwik"
+      },
+      "description": "Documentation generator skill for creating comprehensive wiki-style documentation from code and content.",
+      "category": "knowledge",
+      "tags": [
+        "documentation",
+        "content-generation",
+        "knowledge-management",
+        "wiki",
+        "generator",
+        "code-docs",
+        "knowledge-base"
+      ]
+    },
+    {
+      "name": "anyweez-autowiki",
+      "source": {
+        "source": "github",
+        "repo": "anyweez/autowik"
+      },
+      "description": "Local marketplace for agent-wiki plugin, enabling knowledge base integration and documentation management in Claude Code.",
+      "category": "knowledge",
+      "tags": [
+        "knowledge-management",
+        "documentation",
+        "marketplace",
+        "wiki",
+        "knowledge",
+        "local"
+      ]
+    }
+  ]
+}
